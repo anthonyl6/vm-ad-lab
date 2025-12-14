@@ -1,0 +1,3 @@
+# Terraform stuff
+.terraform*
+terraform.tfstate*
